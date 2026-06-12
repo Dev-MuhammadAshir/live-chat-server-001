@@ -37,10 +37,10 @@ INFO / WARN / ERROR
 
 🔥 Advanced upgrades:
 Rooms / group chats (WhatsApp style)
-Private 1-to-1 messaging
+Private 1-to-1 messaging / private messaging (DMs)
 Redis pub/sub scaling
-JWT authentication
 Rate limiting (spam protection)
-Message persistence (MongoDB/Postgres)
-Online/offline presence system
-Typing indicators
+Message persistence (MongoDB) / message history (MongoDB)
+Online/offline presence system / Typing indicators
+authentication (JWT login)
+React frontend chat UI
